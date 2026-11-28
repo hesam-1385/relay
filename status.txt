@@ -1,9 +1,9 @@
-when: 2026-11-28T20:25:02Z
+when: 2026-11-28T20:35:14Z
 run: 46180434787
 public-port: 63252
 fixed-port-target: 38841
 extra-port: 12400
-note: heartbeat
+note: tunnel revived
 --- mtp ---
 hesam: tg://proxy?server=134.138.60.0&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=134.138.60.0&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
@@ -14,6 +14,9 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 28.11.2026 20:23:02
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 28.11.2026 20:33:02
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-[2m2026-11-28T20:24:59.973396Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m63252
-[2m2026-11-28T20:24:59.973439Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:63252
+[2m2026-11-28T20:35:13.063626Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m63252
+[2m2026-11-28T20:35:13.063672Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:63252

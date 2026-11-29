@@ -1,9 +1,9 @@
-when: 2026-11-29T11:11:50Z
+when: 2026-11-29T11:11:52Z
 run: 46235386640
 public-port: 47100
 fixed-port-target: 38841
 extra-port: 50428
-note: tunnel revived
+note: heartbeat
 --- mtp ---
 55:51
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs

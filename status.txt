@@ -1,12 +1,11 @@
-when: 2026-11-29T19:51:19Z
+when: 2026-11-29T20:01:31Z
 run: 46295048240
 public-port: 29603
 fixed-port-target: 38841
 extra-port: 3925
-note: heartbeat
+note: tunnel revived
 --- mtp ---
-8a71cb3f9d024e68
-hesam: tg://proxy?server=4.227.171.82&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
+a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=4.227.171.82&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
 Got cert from the MASK_HOST cloudflare.com, its length is 1997
 Stats for 29.11.2026 19:18:31
@@ -20,6 +19,9 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 29.11.2026 19:48:31
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 29.11.2026 19:58:31
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-[2m2026-11-29T19:51:17.740442Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m29603
-[2m2026-11-29T19:51:17.740468Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:29603
+[2m2026-11-29T20:01:30.267181Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m29603
+[2m2026-11-29T20:01:30.267210Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:29603

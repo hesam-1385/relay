@@ -1,9 +1,9 @@
-when: 2026-11-29T08:28:27Z
+when: 2026-11-29T08:28:28Z
 run: 46235386640
 public-port: 47100
 fixed-port-target: 38841
 extra-port: 50428
-note: tunnel revived
+note: heartbeat
 --- mtp ---
 7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=51.57.153.168&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d

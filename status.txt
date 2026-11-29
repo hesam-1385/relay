@@ -1,14 +1,11 @@
-when: 2026-11-29T04:34:59Z
+when: 2026-11-29T04:45:11Z
 run: 46209466074
 public-port: 50130
 fixed-port-target: 38841
 extra-port: 24644
-note: heartbeat
+note: tunnel revived
 --- mtp ---
-19:51
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 29.11.2026 03:29:51
+29:51
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 29.11.2026 03:39:51
@@ -28,6 +25,9 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 29.11.2026 04:29:51
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 29.11.2026 04:39:51
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-[2m2026-11-29T04:34:57.371498Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m50130
-[2m2026-11-29T04:34:57.371551Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:50130
+[2m2026-11-29T04:45:10.336438Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m50130
+[2m2026-11-29T04:45:10.336494Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:50130

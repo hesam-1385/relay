@@ -1,16 +1,18 @@
-when: 2026-11-30T00:55:56Z
+when: 2026-11-30T01:06:10Z
 run: 46327321727
 public-port: 38841
 fixed-port-target: 38841
 extra-port: 60097
-note: started
+note: tunnel revived
 --- mtp ---
 hesam: tg://proxy?server=40.86.18.141&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=40.86.18.141&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=40.86.18.141&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
 Got cert from the MASK_HOST cloudflare.com, its length is 1997
+Stats for 30.11.2026 01:05:42
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-[2m2026-11-30T00:55:47.961321Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m38841
-[2m2026-11-30T00:55:47.961364Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:38841
-[2m2026-11-30T00:55:48.779846Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m16eed703-15f2-4592-9e7c-d098378938d6[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T00:55:54.892170Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m16eed703-15f2-4592-9e7c-d098378938d6[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
+Error: could not connect to bore.pub:7835
+
+Caused by:
+    timed out

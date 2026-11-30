@@ -1,36 +1,14 @@
-when: 2026-11-30T06:31:08Z
-run: 46327321727
-public-port: 38841
+when: 2026-11-30T06:42:04Z
+run: 46362930059
+public-port: 63306
 fixed-port-target: 38841
-extra-port: 60097
-note: heartbeat
+extra-port: 32925
+note: started
 --- mtp ---
-15:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 05:25:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 05:35:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 05:45:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 05:55:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 06:05:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 06:15:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 06:25:43
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+hesam: tg://proxy?server=3.42.157.94&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
+hesam: tg://proxy?server=3.42.157.94&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
+hesam: tg://proxy?server=3.42.157.94&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
+Got cert from the MASK_HOST cloudflare.com, its length is 1997
 --- bore ---
-m=[0m1d9a7cc6-96fe-4672-ba0d-c9418416291c[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T06:10:52.343883Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m1d9a7cc6-96fe-4672-ba0d-c9418416291c[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T06:20:54.045438Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m04a4d711-0e44-4dd0-b4ae-3e3873e0d99e[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T06:21:00.356832Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m04a4d711-0e44-4dd0-b4ae-3e3873e0d99e[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T06:31:02.068450Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m8dcff92d-719b-4724-ba2c-b65ada9e463e[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+[2m2026-11-30T06:42:00.725162Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m63306
+[2m2026-11-30T06:42:00.725215Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:63306

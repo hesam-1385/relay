@@ -1,9 +1,9 @@
-when: 2026-11-30T19:01:34Z
+when: 2026-11-30T19:01:47Z
 run: 46473751725
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
-note: bore restarted
+note: tunnel revived
 --- mtp ---
 3f9d024e68
 hesam: tg://proxy?server=130.131.214.136&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68

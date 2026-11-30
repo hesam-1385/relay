@@ -1,14 +1,11 @@
-when: 2026-11-30T02:38:04Z
+when: 2026-11-30T02:48:12Z
 run: 46327321727
 public-port: 38841
 fixed-port-target: 38841
 extra-port: 60097
 note: heartbeat
 --- mtp ---
-25:42
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 01:35:42
+35:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 30.11.2026 01:45:42
@@ -28,9 +25,12 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 30.11.2026 02:35:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 30.11.2026 02:45:42
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-m=[0m69a300c7-a4e3-44dc-afc5-52a11ea6c1cc[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T02:17:48.659598Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m69a300c7-a4e3-44dc-afc5-52a11ea6c1cc[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T02:27:50.176073Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m2d34adb0-c7b3-4f29-8e48-8badd286de17[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T02:27:56.349724Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m2d34adb0-c7b3-4f29-8e48-8badd286de17[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T02:37:58.041896Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m9b38133d-403f-4b84-bc94-8dd2897084ab[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+m=[0me504f304-9850-4374-8a9d-b132fee58245[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+[2m2026-11-30T02:42:36.577050Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0me504f304-9850-4374-8a9d-b132fee58245[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
+[2m2026-11-30T02:42:36.792106Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0mb890a238-2b5b-43bd-9d02-ccc147632492[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+[2m2026-11-30T02:42:37.106511Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0mb890a238-2b5b-43bd-9d02-ccc147632492[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
+[2m2026-11-30T02:48:05.978491Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m4a7196fe-fa37-4355-8320-28ae37b1ddc0[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection

@@ -1,9 +1,9 @@
-when: 2026-11-30T04:19:22Z
+when: 2026-11-30T04:24:24Z
 run: 46327321727
 public-port: 38841
 fixed-port-target: 38841
 extra-port: 60097
-note: heartbeat
+note: bore restarted
 --- mtp ---
 05:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
@@ -29,8 +29,5 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 Stats for 30.11.2026 04:15:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-m=[0mcf2e3ec1-0d6b-42e1-bda0-e48d8ed341da[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T03:59:07.118169Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0mcf2e3ec1-0d6b-42e1-bda0-e48d8ed341da[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T04:09:08.668724Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m9992ee9d-6e10-413d-a5f7-b14c3a743a3c[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T04:09:14.821924Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m9992ee9d-6e10-413d-a5f7-b14c3a743a3c[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T04:19:16.430327Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0md8b179a0-dda7-4e32-b1e3-0ac027b118c6[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+[2m2026-11-30T04:24:24.138716Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m connected to server [3mremote_port[0m[2m=[0m38841
+[2m2026-11-30T04:24:24.138761Z[0m [32m INFO[0m [2mbore_cli::client[0m[2m:[0m listening at bore.pub:38841

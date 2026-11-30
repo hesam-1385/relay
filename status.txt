@@ -1,14 +1,11 @@
-when: 2026-11-30T02:58:19Z
+when: 2026-11-30T03:08:27Z
 run: 46327321727
 public-port: 38841
 fixed-port-target: 38841
 extra-port: 60097
 note: heartbeat
 --- mtp ---
-45:42
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 30.11.2026 01:55:42
+55:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 30.11.2026 02:05:42
@@ -28,9 +25,12 @@ hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 30.11.2026 02:55:42
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 30.11.2026 03:05:42
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
-m=[0mb890a238-2b5b-43bd-9d02-ccc147632492[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
-[2m2026-11-30T02:42:37.106511Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0mb890a238-2b5b-43bd-9d02-ccc147632492[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
-[2m2026-11-30T02:48:05.978491Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m4a7196fe-fa37-4355-8320-28ae37b1ddc0[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+m=[0m4a7196fe-fa37-4355-8320-28ae37b1ddc0[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
 [2m2026-11-30T02:48:12.153160Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m4a7196fe-fa37-4355-8320-28ae37b1ddc0[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
 [2m2026-11-30T02:58:13.700465Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m6dfd4253-9fa9-4088-9e21-0ca8325041cf[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection
+[2m2026-11-30T02:58:19.859285Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0m6dfd4253-9fa9-4088-9e21-0ca8325041cf[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m connection exited
+[2m2026-11-30T03:08:21.384819Z[0m [32m INFO[0m [1mproxy[0m[1m{[0m[3mid[0m[2m=[0mbc56c2b2-4596-4300-885a-6d9284173d47[1m}[0m[2m:[0m [2mbore_cli::client[0m[2m:[0m new connection

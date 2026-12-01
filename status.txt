@@ -1,9 +1,9 @@
-when: 2026-12-01T15:01:58Z
+when: 2026-12-01T15:02:59Z
 run: 46632578794
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
-note: heartbeat
+note: bore restarted
 --- mtp ---
 46:50
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs

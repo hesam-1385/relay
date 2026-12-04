@@ -1,9 +1,9 @@
-when: 2026-12-04T18:48:12Z
+when: 2026-12-04T18:48:26Z
 run: 47361774926
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
-note: bore restarted
+note: tunnel revived
 --- mtp ---
 34:05
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs

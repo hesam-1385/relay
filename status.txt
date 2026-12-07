@@ -1,11 +1,11 @@
-when: 2026-12-07T08:56:48Z
+when: 2026-12-07T08:57:49Z
 run: 47772729107
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
 note: bore restarted
 --- mtp ---
-hesam: tg://proxy?server=135.119.38.59&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
+71cb3f9d024e68
 hesam: tg://proxy?server=135.119.38.59&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=135.119.38.59&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
 Got cert from the MASK_HOST cloudflare.com, its length is 1997
@@ -16,6 +16,9 @@ Stats for 07.12.2026 08:37:30
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 07.12.2026 08:47:30
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 07.12.2026 08:57:30
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
 Error: could not connect to bore.pub:7835

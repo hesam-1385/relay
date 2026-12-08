@@ -1,4 +1,4 @@
-when: 2026-12-08T02:00:21Z
+when: 2026-12-08T02:01:23Z
 run: 47959806178
 public-port: 7835
 fixed-port-target: 38841
@@ -9,6 +9,8 @@ hesam: tg://proxy?server=52.182.171.82&port=3129&secret=e5c1a7b93d24f60e8a71cb3f
 hesam: tg://proxy?server=52.182.171.82&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=52.182.171.82&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
 Got cert from the MASK_HOST cloudflare.com, its length is 1998
+Stats for 08.12.2026 02:00:41
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
 Error: could not connect to bore.pub:7835
 

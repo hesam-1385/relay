@@ -1,9 +1,9 @@
-when: 2026-12-09T07:12:53Z
+when: 2026-12-09T07:13:37Z
 run: 48243385361
-public-port: none
+public-port: 7835
 fixed-port-target: 38841
-extra-port: none
-note: waiting for fixed port
+extra-port: 7835
+note: started
 --- mtp ---
 hesam: tg://proxy?server=52.7.11.124&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=52.7.11.124&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68

@@ -1,14 +1,11 @@
-when: 2026-12-09T11:37:05Z
+when: 2026-12-09T11:37:19Z
 run: 48243385361
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
-note: bore restarted
+note: tunnel revived
 --- mtp ---
-17:06
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 09.12.2026 10:27:06
+27:06
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 09.12.2026 10:37:06
@@ -27,6 +24,9 @@ Stats for 09.12.2026 11:17:06
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 09.12.2026 11:27:06
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 09.12.2026 11:37:06
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
 Error: could not connect to bore.pub:7835

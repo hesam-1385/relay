@@ -1,33 +1,14 @@
-when: 2026-12-10T18:13:37Z
-run: 48537644080
-public-port: 7835
+when: 2026-12-10T18:14:59Z
+run: 48604976194
+public-port: none
 fixed-port-target: 38841
-extra-port: 7835
-note: bore restarted
+extra-port: none
+note: waiting for fixed port
 --- mtp ---
-03:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 17:13:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 17:23:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 17:33:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 17:43:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 17:53:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 18:03:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
-
-Stats for 10.12.2026 18:13:15
-hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+hesam: tg://proxy?server=20.171.20.22&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
+hesam: tg://proxy?server=20.171.20.22&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
+hesam: tg://proxy?server=20.171.20.22&port=3129&secret=eee5c1a7b93d24f60e8a71cb3f9d024e68636c6f7564666c6172652e636f6d
+Got cert from the MASK_HOST cloudflare.com, its length is 1998
 --- bore ---
 Error: could not connect to bore.pub:7835
 

@@ -1,12 +1,11 @@
-when: 2026-12-10T19:34:24Z
+when: 2026-12-10T19:35:26Z
 run: 48604976194
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
 note: bore restarted
 --- mtp ---
-from the MASK_HOST cloudflare.com, its length is 1998
-Stats for 10.12.2026 18:24:50
+24:50
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 10.12.2026 18:34:50
@@ -25,6 +24,9 @@ Stats for 10.12.2026 19:14:51
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 
 Stats for 10.12.2026 19:24:51
+hesam: 0 connects (0 current), 0.00 MB, 0 msgs
+
+Stats for 10.12.2026 19:34:51
 hesam: 0 connects (0 current), 0.00 MB, 0 msgs
 --- bore ---
 Error: could not connect to bore.pub:7835

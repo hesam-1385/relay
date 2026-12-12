@@ -1,9 +1,9 @@
-when: 2026-12-12T06:00:47Z
+when: 2026-12-12T06:01:49Z
 run: 48931901462
 public-port: 7835
 fixed-port-target: 38841
 extra-port: 7835
-note: heartbeat
+note: bore restarted
 --- mtp ---
 sam: tg://proxy?server=172.182.225.161&port=3129&secret=e5c1a7b93d24f60e8a71cb3f9d024e68
 hesam: tg://proxy?server=172.182.225.161&port=3129&secret=dde5c1a7b93d24f60e8a71cb3f9d024e68
